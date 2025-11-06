@@ -1,0 +1,109 @@
+/* ====== General Page Styles ====== */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  background-color: #fafafa;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+header {
+  background-color: #6fc3df;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+footer {
+  background-color: #444;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ====== Skip Link ====== */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ====== Navigation ====== */
+nav {
+  display: inline-block;
+  width: 80%;
+  background-color: #f0f0f0;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Commenting out old li styling */
+/* li {
+  list-style: none;
+  margin: 5px;
+  padding: 5px;
+} */
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* ====== Style only nav image ====== */
+nav img {
+  width: 10%;
+  vertical-align: middle;
+}
+
+/* ====== Grid Layout ====== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 40%);
+  justify-content: center;
+  align-items: start;
+  row-gap: 20px;
+  column-gap: 20px;
+  margin: 30px;
+  text-align: center;
+}
+
+/* Style only images inside .grid */
+.grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ====== Flex Layout ====== */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+  margin: 30px;
+  text-align: center;
+}
+
+.flex img {
+  width: 250px;
+  border-radius: 10px;
+}
